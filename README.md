@@ -14,3 +14,7 @@ Small apps ready to deploy on [Shipo](https://shipo.dev). In a folder: `shipo in
 | `wordpress` | WordPress + MySQL + a volume for uploads |
 
 Apps listen on `$PORT` (8080).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
