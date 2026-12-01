@@ -1,0 +1,6 @@
+# Settings kept with the code: each deploy applies them.
+[deploy]
+pre_deploy  = "npm run migrate"   # before the new version takes traffic; if it fails, nothing changes
+healthcheck = "/health"
+memory      = "256MB"
+cpu         = 0.25
