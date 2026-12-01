@@ -1,0 +1,4 @@
+.shipo.json
+node_modules/
+.env*
+__pycache__/

@@ -1,0 +1,9 @@
+{
+  "name": "build-env",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server.js"
+  },
+  "engines": { "node": "22" }
+}
