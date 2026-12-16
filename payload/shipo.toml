@@ -1,0 +1,4 @@
+# Settings kept with the code: each deploy applies them.
+[deploy]
+healthcheck = "/health"    # starts Payload, applies pending migrations, checks the database
+memory      = "1GB"

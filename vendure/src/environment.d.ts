@@ -1,0 +1,34 @@
+export {};
+
+// Here we declare the members of the process.env object, so that we
+// can use them in our application code in a type-safe manner.
+declare global {
+    namespace NodeJS {
+        interface ProcessEnv {
+            APP_ENV: string;
+            VENDURE_SERVER_PORT: string;
+            PORT: string;
+            COOKIE_SECRET: string;
+            SUPERADMIN_USERNAME: string;
+            SUPERADMIN_PASSWORD: string;
+            CORS_ORIGINS?: string;
+            DB_HOST: string;
+            DB_PORT: number;
+            DB_NAME: string;
+            DB_USERNAME: string;
+            DB_PASSWORD: string;
+            DB_SCHEMA: string;
+            DATABASE_URL?: string;
+            PUBLIC_URL?: string;
+            ASSETS_DIR?: string;
+            SMTP_URL?: string;
+            EMAIL_FROM?: string;
+            S3_ENDPOINT?: string;
+            S3_REGION?: string;
+            S3_BUCKET?: string;
+            S3_ACCESS_KEY_ID?: string;
+            S3_SECRET_ACCESS_KEY?: string;
+            S3_FORCE_PATH_STYLE?: string;
+        }
+    }
+}

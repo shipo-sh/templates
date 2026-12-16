@@ -1,0 +1,6 @@
+# Settings kept with the code: each deploy of this service applies them.
+# (The worker runs this service's image, it is not built from here: these do not apply to it.)
+[deploy]
+pre_deploy  = "medusa db:migrate"   # migrations, links and migration scripts, before traffic
+healthcheck = "/health"
+memory      = "1GB"

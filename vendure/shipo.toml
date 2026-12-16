@@ -1,0 +1,5 @@
+# Settings kept with the code: each deploy of this service applies them.
+# (The worker runs this service's image, it is not built from here: these do not apply to it.)
+[deploy]
+healthcheck = "/health"   # once the migrations are applied and the server listens
+memory      = "1GB"

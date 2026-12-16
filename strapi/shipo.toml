@@ -1,0 +1,4 @@
+# Settings kept with the code: each deploy applies them.
+[deploy]
+healthcheck = "/_health"   # live once Strapi answers (204)
+memory      = "1GB"        # idle about 150 MB; image uploads (sharp) need headroom

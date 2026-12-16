@@ -1,4 +1,6 @@
 .shipo.json
 node_modules/
 .env*
+!.env.example
+!.env.template
 __pycache__/
